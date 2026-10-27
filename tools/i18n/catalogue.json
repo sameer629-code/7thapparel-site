@@ -3475,29 +3475,22 @@
   ],
   "kind": "html"
  },
- "e7d129304c17": {
-  "en": "Hira Rashid",
+ "b9eea33f620f": {
+  "en": "Sameer Shahzad",
+  "pages": [
+   "our-story"
+  ],
+  "kind": "attr:img:alt"
+ },
+ "6038615f1a98": {
+  "en": "Chief Executive Officer",
   "pages": [
    "our-story"
   ],
   "kind": "html"
  },
- "7d372defbf86": {
-  "en": "CEO & Co-founder",
-  "pages": [
-   "our-story"
-  ],
-  "kind": "html"
- },
- "94b9c5a8fcd7": {
-  "en": "Runs the European company and the commercial side, and leads product development and sourcing. Your quote, your terms and your escalation all end with her.",
-  "pages": [
-   "our-story"
-  ],
-  "kind": "html"
- },
- "00a620cf318a": {
-  "en": "<a href=\"mailto:support@7thapparel.com\">support@7thapparel.com</a>",
+ "f7b77eac6252": {
+  "en": "Runs the European company and the commercial side. Your quote, your terms and your escalation all end with him.",
   "pages": [
    "our-story"
   ],
@@ -3526,6 +3519,27 @@
  },
  "c18818e4c57a": {
   "en": "<a href=\"mailto:nadeem.qaiser@7thapparel.com\">nadeem.qaiser@7thapparel.com</a>",
+  "pages": [
+   "our-story"
+  ],
+  "kind": "html"
+ },
+ "e7d129304c17": {
+  "en": "Hira Rashid",
+  "pages": [
+   "our-story"
+  ],
+  "kind": "html"
+ },
+ "625fd572e03f": {
+  "en": "Co-founder",
+  "pages": [
+   "our-story"
+  ],
+  "kind": "html"
+ },
+ "a4a5d17cfaec": {
+  "en": "Product development and sourcing. Turns a sketch or a reference garment into a tech pack the floor can actually cut.",
   "pages": [
    "our-story"
   ],
